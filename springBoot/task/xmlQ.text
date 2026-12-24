@@ -19,3 +19,13 @@ A bank maintains customer account information.
 3. Configure both beans in XML.
 4. Inject Bank into Account using Constructor Injection.
 5. Retrieve Account using FileSystemXmlApplicationContext.
+
+
+[
+ persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_2.xsd"
+             version="3.2">
+
+
+]
