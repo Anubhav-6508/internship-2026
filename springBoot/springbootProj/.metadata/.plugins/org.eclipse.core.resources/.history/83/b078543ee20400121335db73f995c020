@@ -1,0 +1,15 @@
+package com.zen.record;
+
+public class MAIN {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Student std=new Student();
+		Student std1=new Student(101, "Anubhav", 54637829L);
+		 std.Id();
+		 std.name();
+		 std.PhoneNo();
+
+	}
+
+}

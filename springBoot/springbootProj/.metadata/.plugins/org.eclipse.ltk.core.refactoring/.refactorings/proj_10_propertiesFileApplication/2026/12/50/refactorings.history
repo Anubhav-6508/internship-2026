@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;std.properties&apos; to &apos;resource&apos;&#x0D;&#x0A;- Original project: &apos;proj_10_propertiesFileApplication&apos;&#x0D;&#x0A;- Destination element: &apos;resource&apos;&#x0D;&#x0A;- Original element: &apos;std.properties&apos;" description="Copy file" element1="src/main/java/com/zen/pf/std.properties" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1796636929532" target="/proj_10_propertiesFileApplication/src/main/resource" units="0" version="1.0"/>
+</session>

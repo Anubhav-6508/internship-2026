@@ -1,0 +1,32 @@
+package com.zen.managment;
+
+import java.util.ArrayList;
+import java.util.Iterator;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+@Component
+public class StudentService {
+	@Autowired
+	CourseService courseService;
+	ArrayList<Student> als=new ArrayList<Student>();
+	
+	public void register(Student std) {
+		Course byId = courseService.findById(std.getCourseId());
+		if(byId==null) {
+			System.out.println("Invalid Course Id");
+		}
+		als.add(std);
+	}
+	
+	public void display() {
+		Iterator<Student> it=als.iterator();
+		while(it.hasNext()) {
+			Student next = it.next();
+			System.out.println(next);
+		}
+		courseService.display();
+	}
+	
+	
+}

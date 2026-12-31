@@ -1,0 +1,33 @@
+package com.nit;
+
+class C extends Thread {
+	synchronized void m1(D d) {
+		System.out.println("C class M1 Start");
+		d.m4();
+		System.out.println("C class M1 Ends");
+
+	}
+
+	void m3() {
+		System.out.println("C class M3 Start");
+		System.out.println("C class M3 Ends");
+	}
+}
+
+class D extends Thread {
+	synchronized void m2(C c) {
+		System.out.println("D class M2 Start");
+		c.m3();
+		System.out.println("D class M2 Ends");
+	}
+
+	void m4() {
+		System.out.println("D class M4 Start");
+		System.out.println("D class M4 Ends");
+	}
+
+}
+
+public class SyncronizedDeadLock {
+
+}

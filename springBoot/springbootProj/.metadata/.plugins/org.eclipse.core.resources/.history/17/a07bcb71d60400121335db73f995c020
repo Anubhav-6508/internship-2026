@@ -1,0 +1,52 @@
+package com.zen;
+
+class A2 extends Thread {
+	B2 b;
+
+	public void setB(B2 b) {
+		this.b = b;
+	}
+
+	public synchronized void m1(B2 b) {
+		System.out.println("A2 M1 start...");
+		System.out.println("A2 M1 resume...");
+		System.out.println("A2 M1 Ends...");
+
+	}
+
+	public synchronized void m3() {
+
+	}
+	
+	@Override
+	public void run() {
+
+	}
+	
+}
+
+class B2 extends Thread {
+	A2 a;
+
+	public void setA(A2 a) {
+		this.a = a;
+	}
+
+	public synchronized void m2(A2 a) {
+
+	}
+
+	public synchronized void m4() {
+
+	}
+	@Override
+	public void run() {
+	
+	}
+	
+
+}
+
+public class DeadLockBySyncronization {
+
+}

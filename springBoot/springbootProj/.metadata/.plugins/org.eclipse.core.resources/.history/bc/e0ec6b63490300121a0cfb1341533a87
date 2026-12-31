@@ -1,0 +1,30 @@
+package com.zen;
+
+public class ThreadCreation2 implements Runnable  {
+
+	@Override
+	public void run() {
+		// TODO Auto-generated method stub
+		
+	}
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+
+}
+
+
+
+
+// how may way we create a thread
+//--> 1. extending Thread class
+//--> 2. implementing Runnable interface
+
+//Which one you will choose
+//--> we will Runnable Interface
+//    suppose ,
+//    if i have extends some another class
+//    then java doesn't supple muliple inhitance
+//    so i will Runnable Interface 

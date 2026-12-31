@@ -1,0 +1,20 @@
+package com.zen;
+
+class Account extends Thread{
+	int account;
+	@Override
+	public void run() {
+		// TODO Auto-generated method stub
+		
+	}
+	public int withdraw(int money) {
+		return account-money;
+	}
+}
+
+
+public class SyncronizedDemo {
+	public static void main(String[] args) {
+		
+	}
+}

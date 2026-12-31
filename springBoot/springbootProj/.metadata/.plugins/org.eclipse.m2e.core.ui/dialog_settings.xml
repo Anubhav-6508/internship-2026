@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="D:\SpringBootProj\springBatch9am\proj22_UnitTestDemo"/>
+			<item value="D:\SpringBootProj\springBatch9am\Proj_20EclipselinkORM"/>
+			<item value="D:\SpringBootProj\springBatch9am\proj19_StudentMngSysByHibernate"/>
+			<item value="D:\SpringBootProj\springBatch9am\HibProj"/>
+			<item value="D:\SpringBootProj\springBatch9am\myTry2"/>
+			<item value="D:\SpringBootProj\springBatch9am\myTry"/>
+			<item value="D:\SpringBootProj\springBatch9am\Proj16_myFirstChatBot"/>
+			<item value="D:\SpringBootProj\springBatch9am\proj15_MarriageEligibiltyApplication\src\main\java\com\zen\injection\MarriageCertificate.java"/>
+			<item value="D:\SpringBootProj\springBatch9am\MultithreadingProj"/>
+			<item value="D:\SpringBootProj\springBatch9am\proj13_CricketApplicationWithFactoryBean"/>
+			<item value="D:\SpringBootProj\springBatch9am\proj8_propertiesFileApplication"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.zen"/>
+		</list>
+		<list key="groupId">
+			<item value="JMS"/>
+			<item value="UnitTest"/>
+		</list>
+		<list key="artifactId">
+			<item value="MyFirstMailSendBYJAVA"/>
+			<item value="proj22_UnitTestDemo"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

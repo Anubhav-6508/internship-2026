@@ -1,0 +1,10 @@
+package com.zen;
+
+public class Thread_3_State {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

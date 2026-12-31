@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Generator.java&apos; to &apos;WishMesgGenWithClassPathXml/src/com.wish.sbeans&apos;&#x0D;&#x0A;- Original project: &apos;WishMesgGenWithXml&apos;&#x0D;&#x0A;- Destination element: &apos;WishMesgGenWithClassPathXml/src/com.wish.sbeans&apos;&#x0D;&#x0A;- Original element: &apos;com.wish.sbeans.Generator.java&apos;" description="Copy compilation unit" destination="=WishMesgGenWithClassPathXml/src&lt;com.wish.sbeans" element1="/src&lt;com.wish.sbeans{Generator.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1794820110890" units="1" version="1.0"/>
+</session>

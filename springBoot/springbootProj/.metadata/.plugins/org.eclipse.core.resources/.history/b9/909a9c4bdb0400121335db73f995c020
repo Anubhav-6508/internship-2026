@@ -1,0 +1,27 @@
+package com.zen;
+
+class Factory{
+	int puriCount;
+	boolean isPresent;
+	public synchronized void producer(int puri) {
+		
+		puriCount=puriCount+puri;
+		System.out.println(puri);
+		isPresent=true;
+	}
+	public synchronized void consumer(int puri) {
+		
+		puriCount=puriCount-puri;
+		System.out.println(puri);
+		isPresent=false;
+	}
+}
+
+public class ITC {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

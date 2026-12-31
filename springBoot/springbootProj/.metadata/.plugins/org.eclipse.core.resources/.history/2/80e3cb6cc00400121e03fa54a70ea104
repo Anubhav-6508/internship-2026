@@ -1,0 +1,19 @@
+package com.nit;
+
+class A extends Thread {
+	void m1(B b) {
+
+	}
+
+}
+
+class B extends Thread {
+	void m1(A a) {
+
+	}
+
+}
+
+public class SyncronizedDeadLock {
+
+}

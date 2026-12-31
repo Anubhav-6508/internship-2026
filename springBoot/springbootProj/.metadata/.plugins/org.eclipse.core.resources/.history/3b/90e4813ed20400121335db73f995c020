@@ -1,0 +1,11 @@
+package com.nit;
+
+public class Demo implements MyIS {
+
+	@Override
+	public void m1() {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

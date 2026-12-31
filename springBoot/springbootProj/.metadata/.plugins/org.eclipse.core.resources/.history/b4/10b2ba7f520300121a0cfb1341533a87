@@ -1,0 +1,17 @@
+package com.zen;
+
+public class Thread_3_State extends Thread{
+	@Override
+	public void run() {
+		System.out.println("Thread_3_State.run()");
+	}
+
+	public static void main(String[] args) {
+		System.out.println("Main Start");
+		Thread_3_State ts=new Thread_3_State();
+		ts.start();
+		System.out.println("Main End");
+
+	}
+
+}

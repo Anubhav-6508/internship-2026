@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.ui.texteditor.GotoLineAction$GotoLineDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="516"/>
+		<item key="DIALOG_Y_ORIGIN" value="280"/>
+	</section>
+	<section name="java.lang.Class">
+		<list key="findhistory">
+			<item value="se"/>
+			<item value="run"/>
+			<item value="EntityManager"/>
+			<item value="EntityManagerImpl"/>
+			<item value="persist"/>
+			<item value="Per"/>
+			<item value="Persit"/>
+		</list>
+	</section>
+</section>

@@ -1,0 +1,5 @@
+package com.zen.config;
+
+public class AppConfig {
+
+}

@@ -1,0 +1,48 @@
+package com.nit;
+
+class Producer extends Thread{
+	int puriCount;
+	@Override
+	public void run() {
+	
+	}
+	
+	public void cookPuri() {
+		if(puriCount>0) {
+			try {
+				wait();
+			} catch (InterruptedException e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
+		}
+		puriCount++;
+		notify();
+	}
+	
+}
+class Consumer extends Thread{
+	@Override
+	public void run() {
+	
+	}
+	public void cookPuri() {
+		if(puriCount==0) {
+			try {
+				wait();
+			} catch (InterruptedException e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
+		}
+		puriCount++;
+		notify();
+	}
+}
+
+
+
+
+public class ITCDemo {
+
+}

@@ -1,0 +1,23 @@
+package com.zen;
+
+/**
+ * Hello world!
+ */
+public class App {
+//	String str="Abc";
+//	String 
+//	public int add(int a, int b) {
+//		return a+b;
+//	}
+//	public String StringVal(String str) {
+//		return str;
+//	}
+	public String str() {
+		String str="ABC";
+		String str2=str;
+		str="bcd";
+		System.out.println(str);
+		System.out.println(str2);
+		retur "Str : "+str+" Str2 : "+str2;
+	}
+}

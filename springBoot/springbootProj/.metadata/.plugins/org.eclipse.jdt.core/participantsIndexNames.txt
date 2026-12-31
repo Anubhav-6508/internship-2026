@@ -1,0 +1,5 @@
+INDEX VERSION 1.134
+D:\SpringBootProj\springBatch9am\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3985968096.index
+\Proj16_myFirstChatBot\src\main\java
+D:\SpringBootProj\springBatch9am\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\970863285.index
+\Proj16_myFirstChatBot\src\main\java

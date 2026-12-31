@@ -1,0 +1,18 @@
+package com.zen;
+
+class A1 extends Thread{
+	@Override
+	public void run() {
+	}
+}
+class B1 extends Thread{
+	@Override
+	public void run() {
+	}
+}
+public class DeadLockByJoin {
+	public static void main(String[] args) {
+		
+	}
+
+}

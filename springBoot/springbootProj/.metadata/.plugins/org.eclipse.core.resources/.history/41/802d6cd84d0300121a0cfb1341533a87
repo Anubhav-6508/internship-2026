@@ -1,0 +1,21 @@
+package com.zen;
+
+public class Threadindependently {
+
+	public static void main(String[] args) {
+
+	}
+
+}
+
+class Thread1 extends Thread {
+	void m1() {
+		String s1=null;
+		s1.toUpperCase();
+		System.out.println("Thread1.m1()");
+	}
+}
+
+class Thread2 extends Thread {
+	
+}

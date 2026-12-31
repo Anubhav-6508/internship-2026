@@ -1,0 +1,6 @@
+package com.nit;
+
+public non-sealed class ABC implements MyIS{
+	
+
+}

@@ -1,0 +1,23 @@
+package com.zen.record;
+
+import java.util.ArrayList;
+
+public class MAIN {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		//Student std=new Student();
+		Student std=new Student(101, "Anubhav", 54637829L);
+//		 IO.println(std.Id());
+//		 IO.println(std.name());
+//		 IO.println(std.PhoneNo());
+		 std=new Student(101, "Anubhav", 77777992l);
+		 IO.println(std.Id());
+		 IO.println(std.name());
+		 IO.println(std.PhoneNo());
+		 
+		 var v= new ArrayList<Integer>();
+
+	}
+
+}

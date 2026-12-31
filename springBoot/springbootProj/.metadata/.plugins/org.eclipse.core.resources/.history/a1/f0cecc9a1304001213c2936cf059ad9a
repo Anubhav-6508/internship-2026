@@ -1,0 +1,31 @@
+package com.zen;
+
+class Account extends Thread{
+	int account=5000;
+	@Override
+	public void run() {
+		System.out.println(withdraw(3000)+ Thread.currentThread().getName());
+
+        try {
+            Thread.sleep(100);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+	}
+	public synchronized int withdraw(int money) {
+		return  account-money;
+	}
+}
+
+
+public class SyncronizedDemo {
+	public static void main(String[] args) {
+		Account a1=new Account();
+		Thread th=new Thread(a1);
+		System.out.println(a1.account);
+		//System.out.println(th.);
+		a1.start();
+		th.start();
+		
+	}
+}

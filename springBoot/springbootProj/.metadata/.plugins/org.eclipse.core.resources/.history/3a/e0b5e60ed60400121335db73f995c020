@@ -1,0 +1,39 @@
+package com.zen;
+
+class A2 extends Thread {
+	B2 b;
+
+	public void setB(B2 b) {
+		this.b = b;
+	}
+
+	public synchronized void m1() {
+
+	}
+
+	public synchronized void m3() {
+
+	}
+
+}
+
+class B2 extends Thread {
+	A2 a;
+
+	public void setA(A2 a) {
+		this.a = a;
+	}
+
+	public synchronized void m2() {
+
+	}
+
+	public synchronized void m4() {
+
+	}
+
+}
+
+public class DeadLockBySyncronization {
+
+}

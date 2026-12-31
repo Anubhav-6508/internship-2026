@@ -1,0 +1,21 @@
+package com.zen;
+
+class Factory{
+	int puriCount;
+	boolean isPresent;
+	public void producer() {
+		
+	}
+	public void consumer() {
+		
+	}
+}
+
+public class ITC {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,42 @@
+package com.zen;
+
+class A1 extends Thread{
+	B1 b;
+	public void setB(B1 b) {
+		this.b = b;
+	}
+
+	@Override
+	public void run() {
+		System.out.println("A1 start");
+		try {
+			b.join();
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+}
+class B1 extends Thread{
+	A1 a;
+	
+	public void setA(A1 a) {
+		this.a = a;
+	}
+
+	@Override
+	public void run() {
+		try {
+			a.join();
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+}
+public class DeadLockByJoin {
+	public static void main(String[] args) {
+		
+	}
+
+}

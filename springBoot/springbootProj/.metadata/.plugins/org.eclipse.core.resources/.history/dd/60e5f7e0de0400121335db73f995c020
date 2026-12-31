@@ -1,0 +1,5 @@
+package com.zen;
+
+public sealed interface SInterface {
+
+}

@@ -1,0 +1,47 @@
+package com.nit;
+
+class C extends Thread {
+     @Override
+    public void run() {
+    	// TODO Auto-generated method stub
+    	m1(new D());
+    }
+	
+	synchronized void m1(D d) {
+		System.out.println("C class M1 Start");
+		d.m4();
+		System.out.println("C class M1 Ends");
+
+	}
+
+	void m3() {
+		System.out.println("C class M3 Start");
+		System.out.println("C class M3 Ends");
+	}
+}
+
+class D extends Thread {
+	 @Override
+	    public void run() {
+		 m2(new C());
+
+	    }
+	synchronized void m2(C c) {
+		System.out.println("D class M2 Start");
+		c.m3();
+		System.out.println("D class M2 Ends");
+	}
+
+	void m4() {
+		System.out.println("D class M4 Start");
+		System.out.println("D class M4 Ends");
+	}
+
+}
+
+public class SyncronizedDeadLock {
+	public static void main(String[] args) {
+		C c=new C();
+		D d=new D();
+	}
+}

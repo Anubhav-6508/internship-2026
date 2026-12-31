@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.zen.sbean.MRF&apos; to &apos;MRF_Bat&apos;&#x0D;&#x0A;- Original project: &apos;proj11_CricketApplication&apos;&#x0D;&#x0A;- Original element: &apos;com.zen.sbean.MRF&apos;&#x0D;&#x0A;- Renamed element: &apos;com.zen.sbean.MRF_Bat&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;MRF&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.zen.sbean{MRF.java[MRF" matchStrategy="1" name="MRF_Bat" qualified="false" references="true" similarDeclarations="false" stamp="1796720644651" textual="false" version="1.0"/>
+</session>

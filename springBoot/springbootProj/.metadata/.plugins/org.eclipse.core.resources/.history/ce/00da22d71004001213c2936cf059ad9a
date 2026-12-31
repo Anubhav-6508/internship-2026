@@ -1,0 +1,10 @@
+package com.zen;
+
+class Account{
+	int account;
+}
+
+
+public class SyncronizedDemo {
+
+}

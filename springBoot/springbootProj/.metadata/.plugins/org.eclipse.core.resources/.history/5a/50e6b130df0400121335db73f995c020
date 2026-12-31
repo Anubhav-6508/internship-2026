@@ -1,0 +1,12 @@
+package com.zen;
+
+public class A implements SInterface{
+
+	@Override
+	public void m1() {
+		// TODO Auto-generated method stub
+		
+	}
+	
+
+}
